@@ -190,7 +190,40 @@
     .res-link.plain { color:var(--text-muted); text-decoration:none; }
 
     /* Learning sequence (Unit Map tab) */
-    .seq { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:32px; align-items:stretch; }
+    .seq {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);  /* 4 per row: 4 + 3 */
+      gap: 24px 28px;
+      margin-bottom: 32px;
+    }
+    .seq-step {
+      min-width: 0;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      position: relative;
+    }
+    
+/* Arrow after each box, except the last */
+    .seq-step:not(:last-child)::after {
+      content: "→";
+      position: absolute;
+      right: -22px;            /* half the gap + half the glyph width */
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--border-mid);
+      font-size: 18px;
+    }
+/* No arrow at the end of a row (the 4th box) */
+    .seq-step:nth-child(4)::after { content: none; }
+
+    @media (max-width: 780px) {
+      .seq { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .seq-step::after { content: none !important; }
+    }
+    
+    /*.OLD CODE seq { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:32px; align-items:stretch; }
     .seq-step {
       flex:1; min-width:130px; background:var(--panel); border:1px solid var(--border);
       border-radius:8px; padding:14px 16px; position:relative;
@@ -203,7 +236,9 @@
     .seq-step h5 { font-family:var(--font-display); font-size:13px; font-weight:600; color:#14304d; margin-bottom:3px; line-height:1.3; }
     .seq-step .seq-time { font-size:11.5px; color:var(--text-muted); }
     .seq-arrow { align-self:center; color:var(--border-mid); font-size:18px; }
-    @media(max-width:780px){ .seq-arrow { display:none; } .seq-step { min-width:calc(50% - 6px); } }
+    @media(max-width:780px){ .seq-arrow { display:none; } .seq-step { min-width:calc(50% - 6px); } } */
+
+    
 
     /* Download buttons (Resources tab) */
     .dl-section { margin-bottom:34px; }
@@ -431,17 +466,11 @@
         <!-- Visual progression -->
         <div class="seq">
           <div class="seq-step"><div class="seq-n">1</div><h5>Why Model</h5><div class="seq-time">~60 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">2</div><h5>Reliable Strategies</h5><div class="seq-time">~60 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">3</div><h5>The Epidemic Simulation</h5><div class="seq-time">~60 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">4</div><h5>Planning an Experiment</h5><div class="seq-time">~120 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">5</div><h5>Resolving Disagreement</h5><div class="seq-time">~60 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">6</div><h5>Making Sense of Data</h5><div class="seq-time">~60 min</div></div>
-          <div class="seq-arrow">→</div>
           <div class="seq-step"><div class="seq-n">7</div><h5>Connecting to the Public Sphere</h5><div class="seq-time">~60 min</div></div>
         </div>
 
