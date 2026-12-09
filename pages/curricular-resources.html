@@ -217,11 +217,18 @@
     }
 /* No arrow at the end of a row (the 4th box) */
     .seq-step:nth-child(4)::after { content: none; }
-
-    @media (max-width: 780px) {
-      .seq { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .seq-step::after { content: none !important; }
+    
+    .seq-step .seq-n {
+      font-family:var(--font-display); font-size:11px; font-weight:600;
+      color:#fff; background:#1a5ea8; width:22px; height:22px; border-radius:50%;
+      display:flex; align-items:center; justify-content:center; margin-bottom:8px;
     }
+    .seq-step h5 { font-family:var(--font-display); font-size:13px; font-weight:600; color:#14304d; margin-bottom:3px; line-height:1.3; }
+    .seq-step .seq-time { font-size:11.5px; color:var(--text-muted); }
+    
+    @media(max-width:780px){
+      .seq { grid-template-columns:repeat(2, 1fr); gap:12px; } 
+      .seq-step::after { content:none !important; } }
     
     /*.OLD CODE seq { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:32px; align-items:stretch; }
     .seq-step {
