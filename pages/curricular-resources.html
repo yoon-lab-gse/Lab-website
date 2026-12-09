@@ -80,7 +80,7 @@
       padding-top:4px;
     }
     .mu-tab {
-      font-family:var(--font-display); font-size:15px; font-weight:500;
+      font-family:var(--font-display); font-size:16px; font-weight:500;
       color:var(--text-muted); background:none; border:none; cursor:pointer;
       padding:12px 22px; border-bottom:3px solid transparent; margin-bottom:-2px;
       transition:color .15s, border-color .15s; display:flex; align-items:center; gap:8px;
@@ -112,11 +112,11 @@
     }
     .mu-bar.teal { background:#2c6da3; }
     .mu-content {
-      border:1px solid var(--border); border-top:none;
+      border:2px solid var(--border); border-top:none;
       border-radius:0 0 8px 8px; padding:22px 24px;
       background:var(--panel);
     }
-    .mu-content p { font-size:15px; color:var(--text); line-height:1.7; }
+    .mu-content p { font-size:17px; color:var(--text); line-height:1.7; }
 
     /* Overview + IEF two-column */
     .mu-overview-grid { display:grid; grid-template-columns:1.5fr 1fr; gap:20px; }
@@ -126,24 +126,24 @@
     .ief-item { display:flex; gap:12px; margin-bottom:18px; }
     .ief-item:last-child { margin-bottom:0; }
     .ief-icon { font-size:22px; flex-shrink:0; line-height:1.3; }
-    .ief-text h5 { font-family:var(--font-display); font-size:14px; font-weight:600; color:var(--text-bright); margin-bottom:3px; }
-    .ief-text p { font-size:13px; color:var(--text-muted); line-height:1.6; }
-    .ief-text .ief-note { font-style:italic; font-size:12.5px; color:var(--text-dim); margin-top:4px; }
+    .ief-text h5 { font-family:var(--font-display); font-size:16px; font-weight:600; color:var(--text-bright); margin-bottom:3px; }
+    .ief-text p { font-size:15px; color:var(--text-muted); line-height:1.6; }
+    .ief-text .ief-note { font-style:italic; font-size:14px; color:var(--text-dim); margin-top:4px; }
 
     /* NGSS grid */
     .ngss-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:24px; }
     @media(max-width:780px){ .ngss-grid { grid-template-columns:1fr; } }
-    .ngss-col h4 { font-family:var(--font-display); font-size:16px; font-weight:600; color:#1a5ea8; margin-bottom:12px; }
+    .ngss-col h4 { font-family:var(--font-display); font-size:17px; font-weight:600; color:#1a5ea8; margin-bottom:12px; }
     .lo-group { margin-bottom:16px; }
-    .lo-group strong { display:block; font-size:13.5px; color:var(--text-bright); margin-bottom:4px; }
-    .lo-group ol { margin:0 0 0 18px; font-size:13.5px; color:var(--text); line-height:1.6; }
+    .lo-group strong { display:block; font-size:15px; color:var(--text-bright); margin-bottom:4px; }
+    .lo-group ol { margin:0 0 0 18px; font-size:15px; color:var(--text); line-height:1.6; }
     .dci-row { margin-bottom:14px; padding-bottom:14px; border-bottom:1px solid var(--border); }
     .dci-row:last-child { border-bottom:none; }
-    .dci-code { font-family:var(--font-display); font-size:12px; font-weight:600; color:#14304d; background:var(--panel-light); padding:2px 8px; border-radius:4px; display:inline-block; margin-bottom:5px; }
-    .dci-text { font-size:13px; color:var(--text); line-height:1.55; }
+    .dci-code { font-family:var(--font-display); font-size:14px; font-weight:600; color:#14304d; background:var(--panel-light); padding:2px 8px; border-radius:4px; display:inline-block; margin-bottom:5px; }
+    .dci-text { font-size:14px; color:var(--text); line-height:1.55; }
     .dci-text b { color:#1a5ea8; font-weight:600; }
     .ccc-list { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
-    .ccc-chip { font-family:var(--font-display); font-size:12px; padding:4px 12px; border-radius:16px; background:rgba(201,122,30,0.1); color:#a8650f; border:1px solid rgba(201,122,30,0.22); }
+    .ccc-chip { font-family:var(--font-display); font-size:13px; padding:4px 12px; border-radius:16px; background:rgba(201,122,30,0.1); color:#a8650f; border:1px solid rgba(201,122,30,0.22); }
 
     /* ---- LESSON CARDS (PDF format) ---- */
     .lessons-head { font-family:var(--font-display); font-size:22px; font-weight:700; color:#14304d; margin:8px 0 6px; }
@@ -162,8 +162,8 @@
       grid-template-rows:auto auto;
       gap:10px; padding:0 14px 14px;
     }
-    .lp { border-radius:8px; overflow:hidden; border:1px solid var(--border); display:flex; flex-direction:column; }
-    .lp-head { font-family:var(--font-display); font-size:14px; font-weight:600; color:#fff; padding:10px 14px; text-align:center; }
+    .lp { border-radius:8px; overflow:hidden; border:2px solid var(--border); display:flex; flex-direction:column; }
+    .lp-head { font-family:var(--font-display); font-size:15px; font-weight:600; color:#fff; padding:10px 14px; text-align:center; }
     .lp-head.dark { background:#14304d; }
     .lp-head.teal { background:#2c6da3; }
     .lp-body { padding:14px 16px; background:var(--panel); flex:1; }
@@ -175,18 +175,18 @@
       .lesson-grid { grid-template-columns:1fr; grid-template-rows:none; }
       .lp-overview,.lp-takeaways,.lp-whatwedo,.lp-resources { grid-column:1; grid-row:auto; }
     }
-    .lp-meta { font-size:13px; color:var(--text-bright); font-weight:500; margin-bottom:4px; }
-    .lp-slides { font-size:12.5px; color:var(--text-muted); margin-bottom:14px; }
-    .lp-ieflabel { font-family:var(--font-display); font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--cyan); margin-bottom:8px; }
-    .lp-ief { display:flex; gap:8px; margin-bottom:10px; font-size:12.5px; color:var(--text); line-height:1.5; }
-    .lp-ief .ic { font-size:15px; flex-shrink:0; }
+    .lp-meta { font-size:15px; color:var(--text-bright); font-weight:500; margin-bottom:4px; }
+    .lp-slides { font-size:14px; color:var(--text-muted); margin-bottom:14px; }
+    .lp-ieflabel { font-family:var(--font-display); font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--cyan); margin-bottom:8px; }
+    .lp-ief { display:flex; gap:8px; margin-bottom:10px; font-size:14px; color:var(--text); line-height:1.5; }
+    .lp-ief .ic { font-size:16px; flex-shrink:0; }
     .lp-list { list-style:none; margin:0; padding:0; }
-    .lp-list li { font-size:13px; color:var(--text); line-height:1.55; margin-bottom:9px; padding-left:16px; position:relative; }
+    .lp-list li { font-size:14px; color:var(--text); line-height:1.55; margin-bottom:9px; padding-left:16px; position:relative; }
     .lp-list li::before { content:''; position:absolute; left:0; top:7px; width:6px; height:6px; border-radius:50%; background:var(--cyan); }
     .lp-list li b { color:var(--text-bright); font-weight:600; }
     .lp-list.hw li::before { background:var(--amber); }
     .res-links { display:flex; flex-wrap:wrap; gap:10px 24px; }
-    .res-link { font-family:var(--font-display); font-size:13px; font-weight:500; color:var(--cyan); text-decoration:underline; }
+    .res-link { font-family:var(--font-display); font-size:14px; font-weight:500; color:var(--cyan); text-decoration:underline; }
     .res-link.plain { color:var(--text-muted); text-decoration:none; }
 
     /* Learning sequence (Unit Map tab) */
